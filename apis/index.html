@@ -37,7 +37,8 @@
     <script src="./swagger/swagger-ui-standalone-preset.js" charset="UTF-8"> </script>
     <script>
     //Raw list of endpoints
-    const urls = [{
+    const urls = [
+    {
         url: "https://collections.clarin.eu/swagger.json",
         name: "Virtual Collection Registry API (production)"
     }, {
@@ -69,7 +70,10 @@
         name: "Data Object Gateway API (alpha)"
     }, {
         url: "https://beta-vlo.clarin.eu/api/v3/api-docs",
-        name: "VLO 5 API (beta)"
+        name: "Virtual Language Observatory API (beta)"
+    }, {
+        url: "https://vlo.clarin.eu/api/v3/api-docs",
+        name: "Virtual Language Observatory API (production)"
     }, {
         url: "https://dog.clarin.eu/openapi/v1/openapi.json",
         name: "Data Object Gateway API"
